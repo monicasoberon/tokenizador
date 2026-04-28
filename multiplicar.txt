@@ -1,0 +1,15 @@
+program tabla;
+
+var num, i, resultado : int;
+
+main {
+    num = 7;
+    i = 1;
+
+    do {
+        resultado = num * i;
+        print("7 x ", i, " = ", resultado);
+        i = i + 1;
+    } while (i <= 10);
+}
+end
